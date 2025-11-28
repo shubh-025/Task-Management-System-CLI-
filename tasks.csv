@@ -1,0 +1,13 @@
+task_id,title,description,status,assigned_to,due_date
+1001,Make presentation slides,Create the final slides for the project demo,IN_PROGRESS,W02,2025-11-10
+1002,Update README file,Add the 'How to Run' and 'Features' section,IN_PROGRESS,W02,2025-11-15
+1003,Buy lab snacks,Get chips and drinks for the team meeting,IN_PROGRESS,W04,2025-11-12
+1004,Email professor,Send the project status update and final code,COMPLETED,W01,2025-11-01
+1005,Debug main menu,Fix the bug when user types 'a' in the menu,IN_PROGRESS,W05,2025-11-09
+1006,Create project video,Make a 5 minute video on working of project,PENDING,,2025-11-25
+1007,Refactor system.py,Clean up the comments in the 'system.py' file,IN_PROGRESS,W02,2025-11-18
+1008,Write demo script,Finalize the script for the video recording,IN_PROGRESS,W01,2025-11-14
+1010,Research 'rich' library,Find more color options for the UI,PENDING,,2025-11-20
+1011,Package with PyInstaller,Test the final .exe build on a clean machine,COMPLETED,W05,2025-11-22
+1012,Prepare viva questions,Make a list of expected viva questions,IN_PROGRESS,W01,2025-11-13
+1013,Submit Final Report,Combine all documentation into a single PDF,PENDING,,2025-11-28

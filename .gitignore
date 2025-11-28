@@ -1,0 +1,11 @@
+# Ignore Python compiled files
+__pycache__/
+*.pyc
+
+# Ignore Virtual Environments (just in case)
+.venv/
+venv/
+env/
+
+# Ignore large datasets if you have them (optional)
+dataset/
